@@ -1,1 +1,0 @@
-FreakyEffects is a collection of the best effects you need in your Maui applications
