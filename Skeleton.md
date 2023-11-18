@@ -25,13 +25,13 @@
 - Description: Gets or sets the animation used for the skeleton effect.
 - Possible values: None, Fade, Beat, HorizontalShake, VerticalShake and custom animation inheriting from BaseAnimation.
 
-#### AnimationInterval
+### AnimationInterval
 - Type: `Int`
 - Description: Animation interval when is busy.
 - Value in milliseconds.
 - The default value is 500.
 
-#### AnimationParameter 
+### AnimationParameter 
 - Type: double?
 - Animation parameter to modify the animation.
 - The default value is null.
