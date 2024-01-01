@@ -2,7 +2,7 @@ TouchEffects has a property Color that will add a Native animation with the Colo
 
      xmlns:freakyEffects="clr-namespace:Maui.FreakyEffects.TouchEffects;assembly=Maui.FreakyEffects"
      
-     <Image
+     <ContentView
      .
      .
      .
