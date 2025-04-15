@@ -31,5 +31,5 @@ Add the following using statement and then Init the effects in your MauiProgram:
 
 ## NOTE
 
-If you are using `Maui.FreakyControls` with `Maui.FreakyEffects`, the `FreakyControls` initialization internally also initializes `FreakyEffects` hence, no explicit initialization is necessary, If you do so, an exception will be thrown for duplicate effects.
+If you are using `Maui.FreakyControls` with `Maui.FreakyEffects`, the `FreakyControls` initialization internally also initializes `FreakyEffects` hence, no explicit initialization is necessary, If you do so, [an exception will be thrown for duplicate effects.](https://github.com/FreakyAli/Maui.FreakyEffects/issues/21)
 
